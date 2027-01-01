@@ -1,5 +1,0 @@
-# full line comment
-192.0.2.10
-
-192.0.2.25 # inline comment
-198.51.100.0/24
